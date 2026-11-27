@@ -1,0 +1,3 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+The model weights served by this project (LIGHT-AI-3B) are a fine-tune of Qwen2.5-Coder-3B-Instruct and contain modifications made by LIGHT. LIGHT is the fine-tuner, not the creator of the Qwen base model.

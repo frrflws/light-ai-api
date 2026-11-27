@@ -4,7 +4,7 @@ ENV PYTHONUNBUFFERED=1
 WORKDIR /app
 
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates musl && rm -rf /var/lib/apt/lists/* \
-    && ln -sf /usr/lib/x86_64-linux-musl/libc.so.6 /usr/lib/libc.musl-x86_64.so.1
+    && ln -sf /usr/lib/x86_64-linux-musl/libc.so.6 /usr/lib/x86_64-linux-gnu/libc.musl-x86_64.so.1 && ldconfig
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt \
